@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10070C"/>
+      <stop offset="1" stop-color="#451126"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" rx="16" fill="url(#bg)"/>
+  <g font-family="Georgia, serif">
+    <text x="60" y="65" font-size="38" font-weight="bold" fill="#F8F0F3">Skills</text>
+    <rect x="60" y="82" width="110" height="4" fill="#C77B9B">
+      <animate attributeName="width" values="40;180;40" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <g font-size="22" fill="#C77B9B">
+      <text x="60" y="135">Languages</text>
+      <text x="60" y="180">Cloud &amp; Databases</text>
+      <text x="60" y="225">Data Engineering</text>
+      <text x="60" y="270">Tools</text>
+      <text x="60" y="315">Embedded Testing</text>
+      <text x="60" y="360">AI Tools</text>
+    </g>
+    <g font-size="22" fill="#F8F0F3">
+      <text x="330" y="135">Python (Pandas), PySpark, SQL, dbt</text>
+      <text x="330" y="180">AWS (S3, Glue, IAM), Snowflake, Databricks, MySQL</text>
+      <text x="330" y="225">ETL, Data Lake, Data Warehousing, Star Schema, Data Quality</text>
+      <text x="330" y="270">Git, GitHub, Power BI, MS Excel, VS Code</text>
+      <text x="330" y="315">CANoe, CANalyzer, PCAN, BUSMASTER, CAN, UDS</text>
+      <text x="330" y="360">Claude, Cursor, Perplexity, NotebookLM, n8n</text>
+    </g>
+  </g>
+</svg>

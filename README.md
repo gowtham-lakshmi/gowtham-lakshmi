@@ -1,3 +1,5 @@
+![M. Gowtham - Data Engineer](./banner.svg)
+
 # Hi, I'm Gowtham 👋
 
 ### Data Engineer | ETL, AWS & Data Quality | 3 Years in Software & Data Validation

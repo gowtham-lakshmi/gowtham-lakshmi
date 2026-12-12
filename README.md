@@ -21,13 +21,7 @@ data validation for vehicle clusters, transitioning into Data Engineering.
 - Power BI dashboard for delivery trends and order insights
 - **Stack:** Python, MySQL, AWS S3, Snowflake, Power BI
 
-## 🛠️ Skills
-- **Languages:** Python (Pandas), PySpark, SQL, dbt
-- **Cloud & Databases:** AWS (S3, Glue, IAM), Snowflake, Databricks, MySQL
-- **Data Engineering:** ETL, Data Lake, Data Warehousing, Star Schema, Data Quality Testing
-- **Tools:** Git, GitHub, Power BI, MS Excel, VS Code
-- **Embedded Testing:** CANoe, CANalyzer, PCAN, BUSMASTER, CAN Protocol, UDS Diagnostics
-- **AI Tools:** Claude, Cursor, Perplexity, NotebookLM, n8n
+![Skills](./skills.svg)
 
 ## 📫 Connect
 [LinkedIn](https://linkedin.com/in/gowtham-lakshmi-7228b6409) | gowthamlakshmi0801@gmail.com

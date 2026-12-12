@@ -15,5 +15,6 @@ data validation for vehicle clusters, transitioning into Data Engineering.
 
 ![Skills](./skills.svg)
 
-## 📫 Connect
-[LinkedIn](https://linkedin.com/in/gowtham-lakshmi-7228b6409) | gowthamlakshmi0801@gmail.com
+![Connect](./connect.svg)
+
+🔗 [LinkedIn](https://linkedin.com/in/gowtham-lakshmi-7228b6409) | 📧 gowthamlakshmi0801@gmail.com

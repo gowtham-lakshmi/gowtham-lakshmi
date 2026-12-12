@@ -1,4 +1,4 @@
-![M. Gowtham - Data Engineer](./hero.svg)
+![Gowtham M - Data Engineer](./hero.svg)
 
 ![About me](./about.svg)
 
